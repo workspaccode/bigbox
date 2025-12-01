@@ -1,0 +1,16 @@
+admin:
+  - resetDatabase:
+authEnpoint:
+  - createUser:
+  - changeRole:
+  - changePassword:
+  - updateDataUser:
+notificationsEndpoints:
+  - getAllNotification:
+orders:
+  - getOrdersByPage:
+  - createOrder:
+  - getOrderById:
+  - updateOrder:
+user:
+  - getUserById:

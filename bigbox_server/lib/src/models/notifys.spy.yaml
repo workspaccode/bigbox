@@ -1,0 +1,12 @@
+class: Notify
+table: notifys
+fields:
+  userid: int
+  title: String
+  message: String
+  type: String
+  status: String
+  read: bool
+  createdat: DateTime
+  updatedat: DateTime
+  deletedat: DateTime

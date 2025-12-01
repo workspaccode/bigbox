@@ -1,0 +1,11 @@
+class: Suppliers
+table: suppliers
+fields:
+  name: String
+  email: String
+  phone: String
+  address: String
+  createdat: DateTime
+  updatedat: DateTime
+  deletedat: DateTime
+  userid: int

@@ -1,0 +1,19 @@
+class: Orders
+table: orders
+fields:
+  name: String
+  description: String
+  price: double
+  stock: int
+  category: String
+  image: String
+  createdat: DateTime
+  updatedat: DateTime
+  deletedat: DateTime
+  userid: int
+  brandid: int
+  supplierid: int
+  productid: int
+  productcode: String
+  productbarcode: String
+  

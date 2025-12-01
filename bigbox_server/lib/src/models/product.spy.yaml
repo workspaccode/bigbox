@@ -1,0 +1,30 @@
+class: Products
+table: products
+fields:
+  name: String
+  description: String
+  price: double
+  stock: int
+  category: String
+  image: String
+  createdat: DateTime
+  updatedat: DateTime
+  deletedat: DateTime
+  userid: int
+  brandid: int
+  supplierid: int
+  productid: int
+  productcode: String
+  productbarcode: String
+  productsku: String
+  productupc: String
+  productean: String
+  productisbn: String
+  productmpn: String
+  productgtin: String
+  productasin: String
+  productmodel: String
+  productcolor: String
+  productmaterial: String
+  productsize: String
+  productweight: double

@@ -1,0 +1,15 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 8090,
+            "driver": "PostgreSQL",
+            "name": "bigbox",
+            "database": "bigbox",
+            "username": "postgres",
+            "password": "Eo-v4sBLusrIsKggxgURC89L5qmCzpbx"
+        }
+    ]
+}
